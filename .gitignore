@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model files (optional — add if >100MB)
+models/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
